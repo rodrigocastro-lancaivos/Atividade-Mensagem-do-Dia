@@ -1,0 +1,28 @@
+<%- include('partials/header') %>
+
+<div class="container-fluid vh-100 d-flex justify-content-center align-items-center">
+
+  <div class="card shadow-sm p-5 text-center" style="max-width: 800px; width: 100%;">
+
+    <!-- TÍTULO -->
+    <h1 class="display-5 mb-2"><b>Mensagem do Dia</b></h1>
+
+    <!-- SUBTÍTULO -->
+    <p class="text-muted mb-4">Bem-vindo à nossa aplicação!</p>
+
+    <!-- CONTEÚDO -->
+    <p style="
+      font-family: 'Cause', sans-serif;
+      font-size: 2.2rem;
+      line-height: 2;
+      white-space: pre-line;
+      margin: 0;
+    ">
+      "<%= mensagem %>"
+    </p>
+
+  </div>
+
+</div>
+
+<%- include('partials/footer') %>
