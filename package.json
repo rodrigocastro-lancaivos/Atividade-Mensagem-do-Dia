@@ -1,0 +1,26 @@
+{
+  "name": "atividade-mensagem-do-dia",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rodrigocastro-lancaivos/Atividade-Mensagem-do-Dia.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/rodrigocastro-lancaivos/Atividade-Mensagem-do-Dia/issues"
+  },
+  "homepage": "https://github.com/rodrigocastro-lancaivos/Atividade-Mensagem-do-Dia#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-generator": "^4.16.1",
+    "nodemon": "^3.1.14"
+  }
+}
